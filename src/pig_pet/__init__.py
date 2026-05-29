@@ -1,0 +1,2 @@
+"""Pig desktop pet package."""
+

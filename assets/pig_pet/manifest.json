@@ -1,0 +1,595 @@
+{
+  "canvas_size": [
+    472,
+    438
+  ],
+  "anchor": "bottom-center",
+  "padding": 16,
+  "animations": {
+    "idle": {
+      "frame_count": 4,
+      "frames": [
+        {
+          "file": "frames/idle/idle_01.png",
+          "size": [
+            472,
+            438
+          ],
+          "trimmed_size": [
+            361,
+            308
+          ],
+          "paste": [
+            55,
+            114
+          ],
+          "cell_bounds": [
+            0,
+            0,
+            496,
+            793
+          ],
+          "trimmed_bounds": [
+            90,
+            265,
+            451,
+            573
+          ],
+          "source_sheet": "idle_sheet.png"
+        },
+        {
+          "file": "frames/idle/idle_02.png",
+          "size": [
+            472,
+            438
+          ],
+          "trimmed_size": [
+            355,
+            306
+          ],
+          "paste": [
+            58,
+            116
+          ],
+          "cell_bounds": [
+            496,
+            0,
+            992,
+            793
+          ],
+          "trimmed_bounds": [
+            61,
+            270,
+            416,
+            576
+          ],
+          "source_sheet": "idle_sheet.png"
+        },
+        {
+          "file": "frames/idle/idle_03.png",
+          "size": [
+            472,
+            438
+          ],
+          "trimmed_size": [
+            364,
+            315
+          ],
+          "paste": [
+            54,
+            107
+          ],
+          "cell_bounds": [
+            992,
+            0,
+            1487,
+            793
+          ],
+          "trimmed_bounds": [
+            37,
+            226,
+            401,
+            541
+          ],
+          "source_sheet": "idle_sheet.png"
+        },
+        {
+          "file": "frames/idle/idle_04.png",
+          "size": [
+            472,
+            438
+          ],
+          "trimmed_size": [
+            363,
+            298
+          ],
+          "paste": [
+            54,
+            124
+          ],
+          "cell_bounds": [
+            1487,
+            0,
+            1983,
+            793
+          ],
+          "trimmed_bounds": [
+            17,
+            288,
+            380,
+            586
+          ],
+          "source_sheet": "idle_sheet.png"
+        }
+      ]
+    },
+    "walk_left": {
+      "frame_count": 4,
+      "frames": [
+        {
+          "file": "frames/walk_left/walk_left_01.png",
+          "size": [
+            472,
+            438
+          ],
+          "trimmed_size": [
+            375,
+            310
+          ],
+          "paste": [
+            48,
+            112
+          ],
+          "cell_bounds": [
+            0,
+            0,
+            543,
+            724
+          ],
+          "trimmed_bounds": [
+            107,
+            209,
+            482,
+            519
+          ],
+          "source_sheet": "walk_left_sheet.png"
+        },
+        {
+          "file": "frames/walk_left/walk_left_02.png",
+          "size": [
+            472,
+            438
+          ],
+          "trimmed_size": [
+            379,
+            301
+          ],
+          "paste": [
+            46,
+            121
+          ],
+          "cell_bounds": [
+            543,
+            0,
+            1086,
+            724
+          ],
+          "trimmed_bounds": [
+            76,
+            213,
+            455,
+            514
+          ],
+          "source_sheet": "walk_left_sheet.png"
+        },
+        {
+          "file": "frames/walk_left/walk_left_03.png",
+          "size": [
+            472,
+            438
+          ],
+          "trimmed_size": [
+            378,
+            307
+          ],
+          "paste": [
+            47,
+            115
+          ],
+          "cell_bounds": [
+            1086,
+            0,
+            1629,
+            724
+          ],
+          "trimmed_bounds": [
+            57,
+            212,
+            435,
+            519
+          ],
+          "source_sheet": "walk_left_sheet.png"
+        },
+        {
+          "file": "frames/walk_left/walk_left_04.png",
+          "size": [
+            472,
+            438
+          ],
+          "trimmed_size": [
+            377,
+            305
+          ],
+          "paste": [
+            47,
+            117
+          ],
+          "cell_bounds": [
+            1629,
+            0,
+            2172,
+            724
+          ],
+          "trimmed_bounds": [
+            23,
+            214,
+            400,
+            519
+          ],
+          "source_sheet": "walk_left_sheet.png"
+        }
+      ]
+    },
+    "walk_right": {
+      "frame_count": 4,
+      "frames": [
+        {
+          "file": "frames/walk_right/walk_right_01.png",
+          "size": [
+            472,
+            438
+          ],
+          "trimmed_size": [
+            349,
+            297
+          ],
+          "paste": [
+            61,
+            125
+          ],
+          "cell_bounds": [
+            0,
+            0,
+            496,
+            793
+          ],
+          "trimmed_bounds": [
+            114,
+            267,
+            463,
+            564
+          ],
+          "source_sheet": "walk_right_sheet.png"
+        },
+        {
+          "file": "frames/walk_right/walk_right_02.png",
+          "size": [
+            472,
+            438
+          ],
+          "trimmed_size": [
+            352,
+            288
+          ],
+          "paste": [
+            60,
+            134
+          ],
+          "cell_bounds": [
+            496,
+            0,
+            992,
+            793
+          ],
+          "trimmed_bounds": [
+            83,
+            267,
+            435,
+            555
+          ],
+          "source_sheet": "walk_right_sheet.png"
+        },
+        {
+          "file": "frames/walk_right/walk_right_03.png",
+          "size": [
+            472,
+            438
+          ],
+          "trimmed_size": [
+            351,
+            297
+          ],
+          "paste": [
+            60,
+            125
+          ],
+          "cell_bounds": [
+            992,
+            0,
+            1487,
+            793
+          ],
+          "trimmed_bounds": [
+            58,
+            267,
+            409,
+            564
+          ],
+          "source_sheet": "walk_right_sheet.png"
+        },
+        {
+          "file": "frames/walk_right/walk_right_04.png",
+          "size": [
+            472,
+            438
+          ],
+          "trimmed_size": [
+            352,
+            296
+          ],
+          "paste": [
+            60,
+            126
+          ],
+          "cell_bounds": [
+            1487,
+            0,
+            1983,
+            793
+          ],
+          "trimmed_bounds": [
+            25,
+            267,
+            377,
+            563
+          ],
+          "source_sheet": "walk_right_sheet.png"
+        }
+      ]
+    },
+    "sleep": {
+      "frame_count": 4,
+      "frames": [
+        {
+          "file": "frames/sleep/sleep_01.png",
+          "size": [
+            472,
+            438
+          ],
+          "trimmed_size": [
+            395,
+            244
+          ],
+          "paste": [
+            38,
+            178
+          ],
+          "cell_bounds": [
+            0,
+            0,
+            495,
+            793
+          ],
+          "trimmed_bounds": [
+            48,
+            306,
+            443,
+            550
+          ],
+          "source_sheet": "sleep_sheet.png"
+        },
+        {
+          "file": "frames/sleep/sleep_02.png",
+          "size": [
+            472,
+            438
+          ],
+          "trimmed_size": [
+            412,
+            227
+          ],
+          "paste": [
+            30,
+            195
+          ],
+          "cell_bounds": [
+            495,
+            0,
+            990,
+            793
+          ],
+          "trimmed_bounds": [
+            31,
+            335,
+            443,
+            562
+          ],
+          "source_sheet": "sleep_sheet.png"
+        },
+        {
+          "file": "frames/sleep/sleep_03.png",
+          "size": [
+            472,
+            438
+          ],
+          "trimmed_size": [
+            407,
+            249
+          ],
+          "paste": [
+            32,
+            173
+          ],
+          "cell_bounds": [
+            990,
+            0,
+            1486,
+            793
+          ],
+          "trimmed_bounds": [
+            29,
+            300,
+            436,
+            549
+          ],
+          "source_sheet": "sleep_sheet.png"
+        },
+        {
+          "file": "frames/sleep/sleep_04.png",
+          "size": [
+            472,
+            438
+          ],
+          "trimmed_size": [
+            408,
+            234
+          ],
+          "paste": [
+            32,
+            188
+          ],
+          "cell_bounds": [
+            1486,
+            0,
+            1981,
+            793
+          ],
+          "trimmed_bounds": [
+            16,
+            321,
+            424,
+            555
+          ],
+          "source_sheet": "sleep_sheet.png"
+        }
+      ]
+    },
+    "click_reactions": {
+      "frame_count": 4,
+      "frames": [
+        {
+          "file": "frames/click_reactions/click_reactions_01.png",
+          "size": [
+            472,
+            438
+          ],
+          "trimmed_size": [
+            440,
+            373
+          ],
+          "paste": [
+            16,
+            49
+          ],
+          "cell_bounds": [
+            0,
+            0,
+            512,
+            768
+          ],
+          "trimmed_bounds": [
+            60,
+            222,
+            500,
+            595
+          ],
+          "source_sheet": "click_reactions.png"
+        },
+        {
+          "file": "frames/click_reactions/click_reactions_02.png",
+          "size": [
+            472,
+            438
+          ],
+          "trimmed_size": [
+            393,
+            406
+          ],
+          "paste": [
+            39,
+            16
+          ],
+          "cell_bounds": [
+            512,
+            0,
+            1024,
+            768
+          ],
+          "trimmed_bounds": [
+            56,
+            189,
+            449,
+            595
+          ],
+          "source_sheet": "click_reactions.png"
+        },
+        {
+          "file": "frames/click_reactions/click_reactions_03.png",
+          "size": [
+            472,
+            438
+          ],
+          "trimmed_size": [
+            354,
+            337
+          ],
+          "paste": [
+            59,
+            85
+          ],
+          "cell_bounds": [
+            1024,
+            0,
+            1536,
+            768
+          ],
+          "trimmed_bounds": [
+            75,
+            258,
+            429,
+            595
+          ],
+          "source_sheet": "click_reactions.png"
+        },
+        {
+          "file": "frames/click_reactions/click_reactions_04.png",
+          "size": [
+            472,
+            438
+          ],
+          "trimmed_size": [
+            426,
+            350
+          ],
+          "paste": [
+            23,
+            72
+          ],
+          "cell_bounds": [
+            1536,
+            0,
+            2048,
+            768
+          ],
+          "trimmed_bounds": [
+            0,
+            254,
+            426,
+            604
+          ],
+          "source_sheet": "click_reactions.png"
+        }
+      ]
+    }
+  }
+}
