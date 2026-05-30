@@ -11,6 +11,8 @@ if str(SRC) not in sys.path:
 
 from pig_pet.assets import load_manifest  # noqa: E402
 from pig_pet.controller import PetController  # noqa: E402
+from pig_pet.app import scale_dimensions  # noqa: E402
+from pig_pet.launcher import build_vbs_launcher  # noqa: E402
 import run_pig_pet  # noqa: E402
 
 
@@ -28,6 +30,9 @@ class ManifestLoaderTests(unittest.TestCase):
         )
         self.assertEqual(4, len(manifest.animations["idle"].frames))
         self.assertTrue(manifest.animations["sleep"].frames[0].exists())
+
+    def test_scale_dimensions_halves_canvas_for_mini_pet_mode(self) -> None:
+        self.assertEqual((236, 219), scale_dimensions((472, 438), 0.5))
 
 
 class PetControllerTests(unittest.TestCase):
@@ -63,6 +68,27 @@ class PetControllerTests(unittest.TestCase):
 
 
 class LauncherTests(unittest.TestCase):
+    def test_build_vbs_launcher_uses_hidden_pythonw_and_project_paths(self) -> None:
+        script = build_vbs_launcher(
+            pythonw_path=Path(r"C:\Python314\pythonw.exe"),
+            run_script_path=Path(r"C:\Users\wenxiaoting\Documents\New project\run_pig_pet.py"),
+            working_directory=Path(r"C:\Users\wenxiaoting\Documents\New project"),
+        )
+
+        self.assertIn('shell.CurrentDirectory = "C:\\Users\\wenxiaoting\\Documents\\New project"', script)
+        self.assertIn(
+            'quote = Chr(34)',
+            script,
+        )
+        self.assertIn(
+            'command = quote & "C:\\Python314\\pythonw.exe" & quote & " " & quote & "C:\\Users\\wenxiaoting\\Documents\\New project\\run_pig_pet.py" & quote',
+            script,
+        )
+        self.assertIn(
+            'shell.Run command, 0, False',
+            script,
+        )
+
     def test_smoke_test_mode_constructs_window_without_running_mainloop(self) -> None:
         class FakeRoot:
             def __init__(self) -> None:

@@ -19,6 +19,7 @@ class PetController:
         *,
         manifest: SpriteManifest,
         start_position: tuple[int, int],
+        footprint_size: tuple[int, int] | None = None,
         random_seed: int | None = None,
         idle_duration_ms: int = 1600,
         walk_duration_ms: int = 2200,
@@ -27,6 +28,7 @@ class PetController:
         walk_speed_px: int = 12,
     ) -> None:
         self.manifest = manifest
+        self.footprint_size = footprint_size or manifest.canvas_size
         self.position = [start_position[0], start_position[1]]
         self.random = random.Random(random_seed)
         self.idle_duration_ms = idle_duration_ms
@@ -79,7 +81,7 @@ class PetController:
             if self.position[0] <= 0:
                 self.set_state("idle")
         elif self.current_animation == "walk_right":
-            max_x = max(0, screen_width - self.manifest.canvas_size[0])
+            max_x = max(0, screen_width - self.footprint_size[0])
             self.position[0] = min(max_x, self.position[0] + self.walk_speed_px)
             if self.position[0] >= max_x:
                 self.set_state("idle")
